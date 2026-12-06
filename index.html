@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Read Activity</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <table border="1" width="100%" cellpadding="15" cellspacing="0">
+    <tr valign="top">
+      <td width="45%">
+        <h1>Read Activity</h1>
+        <p>Silahkan masukan judul buku</p>
+
+        <form id="form-buku">
+          <input type="hidden" id="index-edit" value="-1">
+
+          <label for="judul-buku">Judul Buku:</label><br>
+          <input type="text" id="judul-buku" name="judul-buku"><br><br>
+
+          <label for="tanggal-mulai">Tanggal Mulai Dibaca:</label><br>
+          <input type="date" id="tanggal-mulai" name="tanggal-mulai"><br><br>
+
+          <label for="tanggal-target">Target Selesai Dibaca:</label><br>
+          <input type="date" id="tanggal-target" name="tanggal-target"><br><br>
+
+          <button type="submit" id="tombol-submit">Submit</button>
+        </form>
+      </td>
+
+      <td width="55%">
+        <h2>Daftar Buku yang Dibaca</h2>
+        <div id="list-buku"></div>
+      </td>
+    </tr>
+  </table>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
